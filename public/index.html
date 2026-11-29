@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="Turn a YouTube video you have permission to use into an MP3.">
+  <title>NeriMP3 — Audio, made yours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="NeriMP3 home"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13M9 10l12-2M5 18.5a3.5 2.5 0 1 0 7 0 3.5 2.5 0 1 0-7 0Zm12-2a3.5 2.5 0 1 0 7 0 3.5 2.5 0 1 0-7 0Z"/></svg></span><span>Neri<span class="brand-light">MP3</span></span></a>
+    <div class="topbar-note"><span class="live-dot"></span> YOUR AUDIO, YOUR WAY</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE. CLEAN. YOURS.</div>
+      <h1>Good video.<br><span>Better on repeat.</span></h1>
+      <p class="hero-copy">Turn a video into an MP3 in just a few clicks.<br class="desktop-break"> Drop in a link and let the music follow you.</p>
+
+      <section class="converter-card" aria-label="YouTube to MP3 converter">
+        <div class="card-top"><div><div class="card-title">Make it audio</div><div class="card-subtitle">Paste a YouTube link to get started</div></div><div class="format-pill"><span class="format-dot"></span> MP3 <span class="format-quality">· HIGH QUALITY</span></div></div>
+        <form id="convert-form" novalidate>
+          <label class="sr-only" for="video-url">YouTube video URL</label>
+          <div class="input-shell"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.07 0l3-3A5 5 0 0 0 13 2.93l-1.72 1.71M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21.07l1.71-1.71"/></svg></span><input id="video-url" name="url" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="url" required><button class="clear-button" id="clear-button" type="button" aria-label="Clear URL" hidden>×</button></div>
+          <button class="convert-button" id="convert-button" type="submit"><span class="button-label">Convert to MP3</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></button>
+        </form>
+        <div class="message" id="message" role="status" aria-live="polite"></div>
+        <div class="progress-area" id="progress-area" hidden><div class="progress-label"><span id="progress-message">Preparing your conversion…</span><span id="progress-percent">0%</span></div><div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div><div class="progress-meta"><span id="progress-speed"></span><span id="progress-eta"></span></div></div>
+        <a class="download-button" id="download-button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg> Download your MP3</a>
+        <div class="card-foot"><span class="lock-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span> Links are processed securely and files are temporary.</div>
+      </section>
+      <p class="legal-note">Only convert videos you own or have permission to download. Please respect creators’ rights and YouTube’s terms.</p>
+    </section>
+
+    <section class="steps" aria-label="How it works"><div class="steps-heading">THREE STEPS. THAT’S IT.</div><div class="step-grid"><article class="step"><div class="step-number">01</div><div><h2>Drop a link</h2><p>Paste a YouTube video URL into the box above.</p></div></article><div class="step-divider"></div><article class="step"><div class="step-number">02</div><div><h2>We do the work</h2><p>Your audio is extracted and converted to MP3.</p></div></article><div class="step-divider"></div><article class="step"><div class="step-number">03</div><div><h2>Take it with you</h2><p>Download your file and listen wherever you go.</p></div></article></div></section>
+  </main>
+  <footer><span>© <span id="year"></span> NeriMP3</span><span>MADE FOR THE MOMENTS ON REPEAT <span class="footer-star">✳</span></span></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>
